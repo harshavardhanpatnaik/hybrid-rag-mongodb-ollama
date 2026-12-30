@@ -1,0 +1,8 @@
+python-dotenv
+pymongo
+pypdf
+langchain-core
+langchain-community
+langchain-mongodb
+langchain-ollama
+langchain-text-splitters
